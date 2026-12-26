@@ -93,18 +93,3 @@ Me chamo Giovanna Souza e sou natural do Rio Grande do Norte. Sou técnica em In
 
 <br/>
 <br/>
-
-### 📊 Estatísticas
-
-<div align="left">
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=giovanna153&show_icons=true&theme=tokyonight&locale=pt-br"
-    alt="Estatísticas do GitHub"
-  />
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=giovanna153&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
-    alt="Linguagens mais utilizadas"
-  />
-</div>
